@@ -1,6 +1,6 @@
 cask "diskpilot" do
-  version "0.6.7"
-  sha256 "fc5d666c4acc0ca2e171fa9361884e1c69fecb58593b6d927cd5a0d3b5cbc8bf"
+  version "0.6.10"
+  sha256 "e1132bfff785bb202c4d047350d89d18176c0a931b8140bc5340e4f7ed1ca980"
 
   url "https://github.com/Devanshgoel-123/diskpilot/releases/download/v#{version}/DiskPilot.dmg"
   name "DiskPilot"
